@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+- name: 🇰🇿 KZ 01 - xiaohe
   type: vless
-  server: 162.159.250.246
-  port: 443
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  server: 38.107.234.57
+  port: 8443
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xstack.mahanfixe.workers.dev
+  servername: 3h-kazakhstan1.09vpn.com
   network: ws
   ws-opts:
-    path: /xiron
+    path: /vless/
     headers:
-      Host: xstack.mahanfixe.workers.dev
+      Host: 3h-kazakhstan1.09vpn.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇰🇿 KZ 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇰🇿 KZ 01 - xiaohe
 rules:
 - MATCH,PROXIES
