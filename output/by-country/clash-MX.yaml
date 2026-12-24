@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - xiaohe
   type: vmess
-  server: 151.242.20.6
+  server: 151.242.20.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,37 +14,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 151.242.20.24
 - name: 🇲🇽 MX 02 - xiaohe
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 03 - xiaohe
-  type: vmess
-  server: 151.242.20.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 04 - xiaohe
-  type: vmess
-  server: 151.242.20.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 05 - xiaohe
   type: vmess
   server: 151.242.20.8
   port: 1270
@@ -55,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.8
-- name: 🇲🇽 MX 06 - xiaohe
+- name: 🇲🇽 MX 03 - xiaohe
   type: vmess
   server: 151.242.20.35
   port: 1270
@@ -66,25 +37,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇲🇽 MX 07 - xiaohe
+- name: 🇲🇽 MX 04 - xiaohe
   type: ss
-  server: 151.242.20.18
+  server: 151.242.20.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇽 MX 08 - xiaohe
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 09 - xiaohe
+- name: 🇲🇽 MX 05 - xiaohe
   type: vmess
   server: 151.242.20.33
   port: 11371
@@ -94,8 +54,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.33
-- name: 🇲🇽 MX 10 - xiaohe
+  servername: ''
+- name: 🇲🇽 MX 06 - xiaohe
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 07 - xiaohe
   type: vmess
   server: 151.242.20.8
   port: 1270
@@ -106,6 +73,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.8
+- name: 🇲🇽 MX 08 - xiaohe
+  type: ss
+  server: 151.242.20.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 09 - xiaohe
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 10 - xiaohe
+  type: vmess
+  server: 151.242.20.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇲🇽 MX 11 - xiaohe
   type: vmess
   server: 151.242.20.15
@@ -116,17 +112,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.15
+  servername: None
 - name: 🇲🇽 MX 12 - xiaohe
-  type: ss
-  server: 151.242.20.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 13 - xiaohe
   type: vmess
-  server: 151.242.20.24
+  server: 151.242.20.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -134,11 +123,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.24
-- name: 🇲🇽 MX 14 - xiaohe
+  servername: 151.242.20.15
+- name: 🇲🇽 MX 13 - xiaohe
   type: vmess
-  server: 151.242.20.8
-  port: 1270
+  server: 151.242.20.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -146,6 +135,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇲🇽 MX 14 - xiaohe
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇲🇽 MX 15 - xiaohe
   type: vmess
   server: 151.242.20.24
@@ -156,8 +152,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇲🇽 MX 16 - xiaohe
+  type: vmess
+  server: 151.242.20.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 17 - xiaohe
+  type: vmess
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 18 - xiaohe
   type: vmess
   server: 151.242.20.17
   port: 1270
@@ -168,27 +186,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇲🇽 MX 17 - xiaohe
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 18 - xiaohe
-  type: ss
-  server: 151.242.20.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇲🇽 MX 19 - xiaohe
   type: vmess
-  server: 151.242.20.6
+  server: 151.242.20.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -196,7 +196,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 151.242.20.33
 - name: 🇲🇽 MX 20 - xiaohe
   type: ss
   server: 151.242.20.27
@@ -204,17 +204,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇽 MX 21 - xiaohe
-  type: vmess
-  server: 151.242.20.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -240,7 +229,6 @@ proxy-groups:
   - 🇲🇽 MX 18 - xiaohe
   - 🇲🇽 MX 19 - xiaohe
   - 🇲🇽 MX 20 - xiaohe
-  - 🇲🇽 MX 21 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -266,6 +254,5 @@ proxy-groups:
   - 🇲🇽 MX 18 - xiaohe
   - 🇲🇽 MX 19 - xiaohe
   - 🇲🇽 MX 20 - xiaohe
-  - 🇲🇽 MX 21 - xiaohe
 rules:
 - MATCH,PROXIES
